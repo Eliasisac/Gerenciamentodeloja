@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236650268273",
+    "project_id": "gerenciamentodeloja-b7486",
+    "storage_bucket": "gerenciamentodeloja-b7486.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236650268273:android:93c71014851de4163d3dd0",
+        "android_client_info": {
+          "package_name": "br.com.isac.gerenciamentodaloja.gereciamentodeloj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW42ETtCA65GmgxoVcCgzWPurkcb93aUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
